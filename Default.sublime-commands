@@ -1,0 +1,22 @@
+[
+  {
+    "caption": "Yap: Insert Last Dictation",
+    "command": "yap_insert_last_dictation"
+  },
+  {
+    "caption": "Yap: Search & Insert Dictation History",
+    "command": "yap_search_dictations"
+  },
+  {
+    "caption": "Yap: Add Selected Word to Custom Words",
+    "command": "yap_add_custom_word"
+  },
+  {
+    "caption": "Yap: Manage Custom Words",
+    "command": "yap_manage_custom_words"
+  },
+  {
+    "caption": "Yap: Open Yap Desktop App",
+    "command": "yap_open_app"
+  }
+]
