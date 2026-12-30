@@ -46,3 +46,8 @@ This package does not register default key bindings so it never conflicts with y
 
 - Sublime Text 3 or 4 (macOS or Windows).
 - [Yap for Mac or Windows](https://yapapp.cc/download?utm_source=sublime-package-control&utm_medium=readme&utm_campaign=sublime-dictation) installed locally (Direct, Mac App Store, Setapp, or Microsoft Store).
+
+## Back-to-Work 2027 & Offline Transcription
+
+- **Back-to-Work 2027 Setup & Offers (Mac, Windows, iPhone, Android):** [yapapp.cc/back-to-work](https://yapapp.cc/back-to-work?utm_source=github&utm_medium=readme&utm_campaign=yap-sublime) ($49 first year, $99 one-time Lifetime, or free 14-day trial with 2 minutes free before creating an account)
+- **Free In-Browser Offline Audio Transcription (zero upload, speaker labels):** [yapapp.cc/offline-transcription](https://yapapp.cc/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=yap-sublime)
