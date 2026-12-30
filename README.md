@@ -1,8 +1,8 @@
 # Yap Dictation for Sublime Text
 
-Use [Yap](https://yapapp.cc/download?utm_source=sublime-package-control&utm_medium=readme&utm_campaign=sublime-dictation) offline voice dictation right inside Sublime Text 3 and 4 on macOS and Windows.
+Use [Yap](https://yapapp.cc/download?utm_source=sublime-package-control&utm_medium=readme&utm_campaign=sublime-dictation) offline voice dictation right inside Sublime Text 4 on macOS and Windows.
 
-Search and insert your local Yap dictation history at the cursor, add codebase symbols or domain terms straight to Yap's local Custom Words dictionary so they are always spelled right, and launch Yap without leaving your editor.
+Search and insert your local Yap dictation history at the cursor, add codebase symbols or domain terms straight to Yap's local Custom Words dictionary to help it spell them correctly, and launch Yap without leaving your editor.
 
 ## Privacy
 
@@ -12,15 +12,11 @@ Search and insert your local Yap dictation history at the cursor, add codebase s
 
 ## Installation
 
-### Package Control
+Open **Preferences → Browse Packages**. Unpack this repository into a folder called `Yap Dictation` there and restart Sublime Text. Keep `.python-version` in the folder to enable read-only History. If updating, replace the previous package instead of adding a second copy.
 
-1. Open the Command Palette (`Cmd+Shift+P` on macOS, `Ctrl+Shift+P` on Windows).
-2. Run **Package Control: Install Package**.
-3. Search for **Yap Dictation** and press Enter.
+Open Yap and complete setup. The plugin is free. Continued dictation after the free period requires [paid access](https://yapapp.cc/pricing?utm_source=sublime-package-control&utm_medium=readme&utm_campaign=sublime-dictation). Enable History in Yap, dictate a sentence and try **Insert Last Dictation** in the Command Palette.
 
-### Manual install
-
-Clone or unpack this repository into your Sublime Text `Packages/` directory as `Yap Dictation`.
+Quit Yap completely before adding or removing words. Reopen it afterward to use your changes. Version 1.0.1 preserves declined suggestions and extra fields in the Words file and refuses to replace an unreadable file.
 
 ## Commands (Command Palette)
 
@@ -44,10 +40,10 @@ This package does not register default key bindings so it never conflicts with y
 
 ## Requirements
 
-- Sublime Text 3 or 4 (macOS or Windows).
+- Sublime Text 4 on macOS or Windows. On older builds, Words commands can still work, but History requires a newer Python runtime.
 - [Yap for Mac or Windows](https://yapapp.cc/download?utm_source=sublime-package-control&utm_medium=readme&utm_campaign=sublime-dictation) installed locally (Direct, Mac App Store, Setapp, or Microsoft Store).
 
-## Back-to-Work 2027 & Offline Transcription
 
-- **Back-to-Work 2027 Setup & Offers (Mac, Windows, iPhone, Android):** [yapapp.cc/back-to-work](https://yapapp.cc/back-to-work?utm_source=github&utm_medium=readme&utm_campaign=yap-sublime) ($49 first year, $99 one-time Lifetime, or free 14-day trial with 2 minutes free before creating an account)
-- **Free In-Browser Offline Audio Transcription (zero upload, speaker labels):** [yapapp.cc/offline-transcription](https://yapapp.cc/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=yap-sublime)
+## More from Yap
+
+[Setup and current offers](https://yapapp.cc/back-to-work?utm_source=github&utm_medium=readme&utm_campaign=yap-sublime) · [Transcribe an audio file in your browser](https://yapapp.cc/offline-transcription?utm_source=github&utm_medium=readme&utm_campaign=yap-sublime)

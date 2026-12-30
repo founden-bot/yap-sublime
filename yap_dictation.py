@@ -143,6 +143,11 @@ class YapAddCustomWordCommand(sublime_plugin.WindowCommand):
             sublime.status_message("Yap: enter a word or phrase up to {} characters.".format(storage.MAX_WORD_LENGTH))
             return
         try:
+            if not sublime.ok_cancel_dialog(
+                "Quit Yap completely before saving, then reopen it to use the new words. "
+                "Add the selected terms to Yap ({})?".format(label), "Save words"
+            ):
+                return
             added, skipped, total = storage.add_custom_words(data_dir, terms)
         except Exception as exc:
             sublime.status_message("Yap: could not update Custom Words ({})".format(exc))
@@ -194,6 +199,11 @@ class YapManageCustomWordsCommand(sublime_plugin.WindowCommand):
                         view.run_command("yap_insert_text", {"text": chosen})
                 elif act_index == 1:
                     try:
+                        if not sublime.ok_cancel_dialog(
+                            "Quit Yap completely, then reopen it after this change. Remove this word from Yap ({})?".format(label),
+                            "Remove word"
+                        ):
+                            return
                         if storage.remove_custom_word(data_dir, chosen):
                             sublime.status_message("Yap: removed '{}' from Custom Words.".format(chosen))
                     except Exception as exc:

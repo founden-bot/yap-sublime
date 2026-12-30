@@ -1,5 +1,6 @@
 # Exclude non-runtime files from Package Control releases
 .* export-ignore
+.python-version -export-ignore
 tests/ export-ignore
 tests/** export-ignore
 .github/ export-ignore
