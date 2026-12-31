@@ -214,12 +214,22 @@ class YapManageCustomWordsCommand(sublime_plugin.WindowCommand):
         self.window.show_quick_panel(panel_items, on_pick)
 
 
+def _windows_startupinfo():
+    if not sys.platform.startswith("win"):
+        return None
+    info = subprocess.STARTUPINFO()
+    info.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+    info.wShowWindow = subprocess.SW_HIDE
+    return info
+
+
 class YapOpenAppCommand(sublime_plugin.WindowCommand):
     def run(self):
+        startupinfo = _windows_startupinfo()
         if sys.platform == "darwin":
             for candidate in ("/Applications/Yap.app", "/Applications/Setapp/Yap.app"):
                 if os.path.isdir(candidate):
-                    subprocess.Popen(["open", candidate])
+                    subprocess.Popen(["open", candidate], startupinfo=startupinfo)
                     sublime.status_message("Yap: opened desktop app.")
                     return
             _prompt_install()
@@ -230,7 +240,8 @@ class YapOpenAppCommand(sublime_plugin.WindowCommand):
                 local = os.environ.get("LOCALAPPDATA", "")
                 exe = os.path.join(local, "Programs", "Yap", "Yap.exe")
                 if os.path.isfile(exe):
-                    subprocess.Popen([exe])
+                    creationflags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+                    subprocess.Popen([exe], startupinfo=startupinfo, creationflags=creationflags)
                     sublime.status_message("Yap: opened desktop app.")
                     return
             _prompt_install()
